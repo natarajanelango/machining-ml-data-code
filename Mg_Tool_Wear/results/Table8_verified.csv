@@ -1,0 +1,7 @@
+Evaluation,XGBoost R²,XGBoost RMSE (cm³),SVR R²,SVR RMSE (cm³)
+Measured + material identity,0.984,0.001233,0.962,0.001904
+Measured without material identity,0.826,0.004091,0.723,0.005162
+Measured + identity + derived,0.987,0.001132,0.950,0.002190
+LOMO: Material 1,-4098.583,0.004862,-16062.699,0.009624
+LOMO: Material 2,-26.600,0.012827,-25.302,0.012522
+LOMO: Material 3,-5.568,0.015934,-6.797,0.017360

@@ -1,0 +1,34 @@
+field,definition
+run,"Original machining sequence, 1–81"
+time,"Cumulative cutting time, min; 2 × run"
+wear,"Primary cumulative volumetric mass loss, cm³; (96.9514 − recorded mass)/8.1; blank for runs 18 and 24"
+raw_mass_g,Original recorded mass in g; retains disputed entries
+mass_status,Audit flag for mass record
+csv_campaign_wear,Earlier CSV wear adjusted to common campaign reference; sensitivity only
+Vwear,Legacy original CSV target; not the primary target
+Material_number,"Categorical material block: 1 monolithic Mg, 2 1 wt.% each graphene/Al₂O₃/cBN, 3 1.5 wt.% each"
+Vc,"Cutting speed, m/min"
+f,"Feed, mm/rev"
+ap,"Depth of cut, mm"
+Tc,"Audited mean centre temperature, °C"
+Tmax,"Audited mean maximum temperature, °C"
+Tmin,"Audited mean minimum temperature, °C"
+FR_calc,"Norm of averaged force components, N"
+dT,"Tmax − Tc, °C"
+spread,"Tmax − Tmin, °C"
+Tload,"2 × Tc, °C min"
+Fload,"2 × FR_calc, N min"
+TF,"FR_calc × Tc, N °C"
+thermal_numeric_count,Number of numeric maximum-temperature readings
+Mean_Fx,"Averaged X force, recorded N"
+Mean_Fy,"Averaged Y force, recorded N"
+Mean_Fz,"Averaged Z force, recorded N"
+DeltaT_max_center,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+Thermal_spread,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+Thermal_load,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+Force_load,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+Thermo_mech_index,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+Mean_FR,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+csv_Tmax,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+csv_Tmin,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
+csv_Tc,Original CSV field retained for audit only; not used in primary analysis in place of audited descriptors.
